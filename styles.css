@@ -1,0 +1,53 @@
+/* Alder and Ivy: custom styles on top of Bootstrap 5.3 */
+:root {
+  --green: #1f3a2e;
+  --green-light: #2f4a3d;
+  --green-dark: #162b21;
+  --cream: #f6eedf;
+  --cream-card: #fdf8ec;
+  --cream-deep: #efe3cf;
+  --gold: #d4b05c;
+  --gold-dark: #8a6a1f;
+  --bs-body-font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+body { background: var(--green); color: var(--cream); overflow-x: hidden; }
+h1, h2, h3, h4, .logo { font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif; font-weight: 500; line-height: 1.15; }
+a { color: inherit; }
+
+.bg-green { background: var(--green); color: var(--cream); }
+.bg-green-dark { background: var(--green-dark); color: var(--cream); }
+.bg-cream { background: var(--cream); }
+.text-green { color: var(--green); }
+
+.eyebrow { font-size: .72rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); margin-bottom: .6rem; }
+.eyebrow-dark { color: var(--gold-dark); }
+
+/* Buttons */
+.btn { font-weight: 700; }
+.btn-gold { background: var(--gold); color: var(--green-dark); border-color: var(--gold); }
+.btn-gold:hover, .btn-gold:focus { background: #e0bf70; color: var(--green-dark); border-color: #e0bf70; }
+.btn-green { background: var(--green); color: var(--cream); border-color: var(--green); }
+.btn-green:hover, .btn-green:focus { background: var(--green-light); color: var(--cream); border-color: var(--green-light); }
+.btn:focus-visible, .form-control:focus { outline: 3px solid var(--gold); outline-offset: 2px; box-shadow: none; }
+
+/* Photo placeholders: swap for <img> when you have real photos */
+.placeholder-box { background: var(--green-light); border: 1.5px dashed var(--gold); border-radius: 14px; color: #fff; font-size: .8rem; font-weight: 500; text-align: center; }
+.placeholder-box > div { display: flex; align-items: center; justify-content: center; padding: 20px; }
+.placeholder-light { background: var(--cream-deep); border-color: var(--gold-dark); color: var(--green); }
+
+/* Steps */
+.step { background: var(--cream-card); border: 1px solid #ebe0c9; border-radius: 14px; overflow: hidden; }
+.step .step-photo { border-radius: 0; border-width: 0 0 1.5px 0; }
+.step img.card-img-top { aspect-ratio: 4 / 3; object-fit: cover; }
+.step .card-title { font-size: 1.5rem; color: var(--green); }
+.step .card-text { color: #3c4a42; font-size: .95rem; }
+.num { width: 44px; height: 44px; border-radius: 50%; background: var(--green); color: var(--gold); font-family: "Cormorant Garamond", Georgia, serif; display: flex; align-items: center; justify-content: center; margin-bottom: 1rem; }
+
+.price { color: var(--gold); font-weight: 700; font-size: .9rem; }
+.story-text { color: #3c4a42; }
+.email-input { background: var(--cream-card); border: 1.5px solid var(--gold); color: var(--green); }
+.note { font-size: .8rem; color: var(--gold); }
+.logo { font-size: 1.7rem; color: var(--gold); }
+
+/* Bootstrap has no 4x5 ratio helper */
+.ratio-4x5 { --bs-aspect-ratio: 125%; }
